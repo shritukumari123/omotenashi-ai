@@ -1,0 +1,10 @@
+groq 
+streamlit 
+transformers 
+sentence-transformers 
+chromadb 
+torch 
+python-dotenv 
+fugashi 
+ipadic 
+jaconv
